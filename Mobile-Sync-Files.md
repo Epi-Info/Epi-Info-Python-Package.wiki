@@ -19,7 +19,7 @@ Touch "Package and Email Data".<br><br>
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Custom_Keys_4.PNG)<br><br>
 Type a password to protect the encrypted data file and touch "Package and Email Data".<br><br>
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Custom_Keys_5.PNG)<br><br>
-Touch "Encryption Keys".<br><br>
+Touch "Custom Keys".<br><br>
 #### Email the data and keys
 The app will create two emails: one with the data file attached and a second email with the encryption keys.<br><br>
 ![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/Custom_Keys_7.PNG)<br><br>
